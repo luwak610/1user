@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+logs/
+tmp/
+temp/
+dist/
+coverage/
+.idea/
+.vscode/
+
+# Runtime outputs and large source material should stay outside the repo.
+raw_sources/
+exports/
+*.csv
+*.jsonl
+*.ndjson
+

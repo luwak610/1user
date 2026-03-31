@@ -1,0 +1,14 @@
+{
+  "vaultRoot": "/mnt/h/Knowledge/MainVault/MainVault",
+  "rawSourcesRoot": "/mnt/h/Knowledge/raw_sources",
+  "exportsRoot": "/mnt/h/Knowledge/exports",
+  "inboxDir": "00_inbox",
+  "distilledDir": "10_distilled",
+  "crystalsDir": "20_crystals",
+  "projectsDir": "30_projects",
+  "outputsDir": "40_outputs",
+  "reviewsDir": "90_reviews",
+  "templatesDir": "99_templates",
+  "syncedKnowledgeDir": "50_synced_kb"
+}
+

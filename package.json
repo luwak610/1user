@@ -1,0 +1,15 @@
+{
+  "name": "knowledge-system-repo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Engineering repo for a one-person AI company knowledge system.",
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "doctor:verbose": "node scripts/doctor.mjs --verbose"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
