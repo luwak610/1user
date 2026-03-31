@@ -6,10 +6,10 @@
   "description": "Engineering repo for a one-person AI company knowledge system.",
   "scripts": {
     "doctor": "node scripts/doctor.mjs",
-    "doctor:verbose": "node scripts/doctor.mjs --verbose"
+    "doctor:verbose": "node scripts/doctor.mjs --verbose",
+    "skill:sync": "bash scripts/sync_skill_to_codex_home.sh"
   },
   "engines": {
     "node": ">=20"
   }
 }
-
