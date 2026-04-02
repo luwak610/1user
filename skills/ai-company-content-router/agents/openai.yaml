@@ -1,4 +1,4 @@
 interface:
   display_name: "AI Company Content Router"
-  short_description: "Route WeChat content into system actions."
-  default_prompt: "按 AI 1人公司内容路由流程处理下面这条元宝总结。"
+  short_description: "Route external content into one system action and continue the branch."
+  default_prompt: "按 AI 1人公司内容路由流程处理下面这条元宝总结，并继续执行对应分支。"
